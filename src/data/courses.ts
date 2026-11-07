@@ -78,7 +78,7 @@ export const COURSES: Course[] = [
         number: 4, span: 's7', featured: true,
         name: 'Photographic / Editorial with Florian Hurel',
         about: 'Learn how hair is created for the camera. See how a look is planned and styled for a shoot, how to work with a team on set, and how salon skills adapt to images. You finish with a photograph of your own work.',
-        duration: '3 days', price: '₹1,50,000',
+        duration: '2 days', price: '₹2,50,000',
         taught: [
             'Image creation and the editorial process',
             'Salon-to-session versatility',

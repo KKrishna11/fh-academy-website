@@ -389,7 +389,7 @@ async function main() {
     // real catalogue: 7 courses with the brochure prices, one batch each, one week apart, flagged as placeholders
     const c = require('../src/catalogue').load();
     const real = c.courses.filter((x) => !x.test).map((x) => [x.number, x.name, x.priceInr]);
-    assert.deepStrictEqual(real.map((x) => x[2]), [30000, 25000, 20000, 150000, 75000, 25000, 10000]);
+    assert.deepStrictEqual(real.map((x) => x[2]), [30000, 25000, 20000, 250000, 75000, 25000, 10000]);
     const bs = c.batches.filter((b) => !b.test);
     assert.strictEqual(bs.length, 7);
     bs.forEach((b, i) => { assert.strictEqual(b.courseNumber, i + 1); assert.strictEqual(b.dates.length, 3); assert.ok(b.placeholder === true && b.enabled === true);
@@ -408,7 +408,7 @@ async function main() {
   // v24: GST 5% is added on top of the listed price, computed on the server only
   {
     const { pricing } = require('../src/catalogue');
-    const expect = [[30000, 1500, 31500], [25000, 1250, 26250], [20000, 1000, 21000], [150000, 7500, 157500], [75000, 3750, 78750], [25000, 1250, 26250], [10000, 500, 10500]];
+    const expect = [[30000, 1500, 31500], [25000, 1250, 26250], [20000, 1000, 21000], [250000, 12500, 262500], [75000, 3750, 78750], [25000, 1250, 26250], [10000, 500, 10500]];
     expect.forEach(([fee, gst, total]) => { const p = pricing(fee, false); assert.deepStrictEqual([p.fee, p.gst, p.total], [fee, gst, total]); });
     assert.deepStrictEqual(pricing(1, true), { fee: 1, gst: 0, total: 1, gstPercent: 0 });
     assert.deepStrictEqual(pricing(10, true), { fee: 10, gst: 0, total: 10, gstPercent: 0 });
