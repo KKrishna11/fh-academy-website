@@ -1,0 +1,129 @@
+{
+  "timing": {
+    "start": "10:00",
+    "end": "17:00",
+    "timezone": "Asia/Kolkata"
+  },
+  "holdMinutes": 0,
+  "batches": [
+    {
+      "id": "C1-2026-11-12",
+      "courseNumber": 1,
+      "courseName": "Salon Intensive Cut & Colour",
+      "priceInr": 30000,
+      "gstInr": 1500,
+      "gstPercent": 5,
+      "totalInr": 31500,
+      "dates": [
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14"
+      ],
+      "seatsLeft": 10,
+      "capacity": 10,
+      "test": false
+    },
+    {
+      "id": "C2-2026-11-19",
+      "courseNumber": 2,
+      "courseName": "Express Colour",
+      "priceInr": 25000,
+      "gstInr": 1250,
+      "gstPercent": 5,
+      "totalInr": 26250,
+      "dates": [
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21"
+      ],
+      "seatsLeft": 10,
+      "capacity": 10,
+      "test": false
+    },
+    {
+      "id": "C3-2026-11-26",
+      "courseNumber": 3,
+      "courseName": "Texture / Updos",
+      "priceInr": 20000,
+      "gstInr": 1000,
+      "gstPercent": 5,
+      "totalInr": 21000,
+      "dates": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28"
+      ],
+      "seatsLeft": 10,
+      "capacity": 10,
+      "test": false
+    },
+    {
+      "id": "C4-2026-12-03",
+      "courseNumber": 4,
+      "courseName": "Photographic / Editorial with Florian Hurel",
+      "priceInr": 150000,
+      "gstInr": 7500,
+      "gstPercent": 5,
+      "totalInr": 157500,
+      "dates": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "seatsLeft": 10,
+      "capacity": 10,
+      "test": false
+    },
+    {
+      "id": "C5-2026-12-10",
+      "courseNumber": 5,
+      "courseName": "Collection by FH Team",
+      "priceInr": 75000,
+      "gstInr": 3750,
+      "gstPercent": 5,
+      "totalInr": 78750,
+      "dates": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "seatsLeft": 10,
+      "capacity": 10,
+      "test": false
+    },
+    {
+      "id": "C6-2026-12-17",
+      "courseNumber": 6,
+      "courseName": "Barbering",
+      "priceInr": 25000,
+      "gstInr": 1250,
+      "gstPercent": 5,
+      "totalInr": 26250,
+      "dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "seatsLeft": 10,
+      "capacity": 10,
+      "test": false
+    },
+    {
+      "id": "C7-2026-12-24",
+      "courseNumber": 7,
+      "courseName": "Self Grooming Class",
+      "priceInr": 10000,
+      "gstInr": 500,
+      "gstPercent": 5,
+      "totalInr": 10500,
+      "dates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "seatsLeft": 10,
+      "capacity": 10,
+      "test": false
+    }
+  ]
+}
