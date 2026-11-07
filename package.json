@@ -1,0 +1,32 @@
+{
+  "name": "florian-hurel-academy-2027",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "npm --prefix server start",
+    "dev:all": "concurrently -k -n web,api \"npm run dev\" \"npm run server\"",
+    "test:server": "npm --prefix server test",
+    "install:all": "npm install && npm --prefix server install",
+    "build:demo": "node scripts/build-demo-data.mjs && VITE_DEMO_PREVIEW=true vite build --outDir dist-demo"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.5"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^9.0.0",
+    "typescript": "^5.5.4",
+    "vite": "^8.3.6"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true
+  }
+}

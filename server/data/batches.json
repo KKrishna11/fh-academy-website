@@ -1,0 +1,163 @@
+{
+  "_note": "One batch per course, each 3 consecutive days (10:00 to 17:00), starting one week after the previous course. Dates and seat counts marked placeholder:true are SAMPLE values: the server will NOT sell a placeholder batch in live mode. Replace dates/seats and delete the placeholder line when the real batch is confirmed. Dates are YYYY-MM-DD. TEST batches (Rs 1, Rs 10 barber) show only when ENABLE_TEST_COURSE=true (never in live mode). zenoti.* IDs come from Zenoti's reply.",
+  "timing": {
+    "start": "10:00",
+    "end": "17:00",
+    "timezone": "Asia/Kolkata"
+  },
+  "batches": [
+    {
+      "id": "C1-2026-11-12",
+      "courseNumber": 1,
+      "dates": [
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14"
+      ],
+      "seats": 10,
+      "enabled": true,
+      "placeholder": true,
+      "zenoti": {
+        "centerId": null,
+        "workshopId": null,
+        "trackId": null
+      }
+    },
+    {
+      "id": "C2-2026-11-19",
+      "courseNumber": 2,
+      "dates": [
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21"
+      ],
+      "seats": 10,
+      "enabled": true,
+      "placeholder": true,
+      "zenoti": {
+        "centerId": null,
+        "workshopId": null,
+        "trackId": null
+      }
+    },
+    {
+      "id": "C3-2026-11-26",
+      "courseNumber": 3,
+      "dates": [
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28"
+      ],
+      "seats": 10,
+      "enabled": true,
+      "placeholder": true,
+      "zenoti": {
+        "centerId": null,
+        "workshopId": null,
+        "trackId": null
+      }
+    },
+    {
+      "id": "C4-2026-12-03",
+      "courseNumber": 4,
+      "dates": [
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "seats": 10,
+      "enabled": true,
+      "placeholder": true,
+      "zenoti": {
+        "centerId": null,
+        "workshopId": null,
+        "trackId": null
+      }
+    },
+    {
+      "id": "C5-2026-12-10",
+      "courseNumber": 5,
+      "dates": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "seats": 10,
+      "enabled": true,
+      "placeholder": true,
+      "zenoti": {
+        "centerId": null,
+        "workshopId": null,
+        "trackId": null
+      }
+    },
+    {
+      "id": "C6-2026-12-17",
+      "courseNumber": 6,
+      "dates": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19"
+      ],
+      "seats": 10,
+      "enabled": true,
+      "placeholder": true,
+      "zenoti": {
+        "centerId": null,
+        "workshopId": null,
+        "trackId": null
+      }
+    },
+    {
+      "id": "C7-2026-12-24",
+      "courseNumber": 7,
+      "dates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "seats": 10,
+      "enabled": true,
+      "placeholder": true,
+      "zenoti": {
+        "centerId": null,
+        "workshopId": null,
+        "trackId": null
+      }
+    },
+    {
+      "id": "TEST",
+      "courseNumber": 99,
+      "dates": [
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26"
+      ],
+      "seats": 50,
+      "enabled": false,
+      "test": true,
+      "zenoti": {
+        "centerId": null,
+        "workshopId": null,
+        "trackId": null
+      }
+    },
+    {
+      "id": "TEST-BARBER",
+      "courseNumber": 98,
+      "dates": [
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "seats": 10,
+      "enabled": false,
+      "test": true,
+      "zenoti": {
+        "centerId": null,
+        "workshopId": null,
+        "trackId": null
+      }
+    }
+  ]
+}

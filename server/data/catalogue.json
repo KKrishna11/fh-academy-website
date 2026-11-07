@@ -1,0 +1,52 @@
+{
+  "_note": "Generated from brochure prices in src/data/courses.ts. Server is the source of truth for price. Update both if a price changes.",
+  "courses": [
+    {
+      "number": 1,
+      "name": "Salon Intensive Cut & Colour",
+      "priceInr": 30000
+    },
+    {
+      "number": 2,
+      "name": "Express Colour",
+      "priceInr": 25000
+    },
+    {
+      "number": 3,
+      "name": "Texture / Updos",
+      "priceInr": 20000
+    },
+    {
+      "number": 4,
+      "name": "Photographic / Editorial with Florian Hurel",
+      "priceInr": 150000
+    },
+    {
+      "number": 5,
+      "name": "Collection by FH Team",
+      "priceInr": 75000
+    },
+    {
+      "number": 6,
+      "name": "Barbering",
+      "priceInr": 25000
+    },
+    {
+      "number": 7,
+      "name": "Self Grooming Class",
+      "priceInr": 10000
+    },
+    {
+      "number": 99,
+      "name": "Payment test (Rs 1)",
+      "priceInr": 1,
+      "test": true
+    },
+    {
+      "number": 98,
+      "name": "Barbering (test course, Rs 10)",
+      "priceInr": 10,
+      "test": true
+    }
+  ]
+}
