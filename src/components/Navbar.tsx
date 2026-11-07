@@ -17,7 +17,7 @@ const HOME_ITEMS: Item[] = [
 const SUB_ITEMS: Item[] = [
   { key: "home", label: "Home", to: "/" },
   { key: "courses", label: "Courses", anchor: "courses" },
-  { key: "brochure", label: "Brochure", to: "/brochure" },
+  // { key: "brochure", label: "Brochure", to: "/brochure" },
 ];
 
 export function Navbar({ minimal = false }: { minimal?: boolean }) {
@@ -222,4 +222,4 @@ export function Navbar({ minimal = false }: { minimal?: boolean }) {
       </div>
     </>
   );
-}git add src/components/Navbar.tsx
+}

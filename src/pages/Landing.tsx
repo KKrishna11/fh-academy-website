@@ -64,7 +64,7 @@ export function Landing() {
                 <Courses />
                 <Experience />
                 <Artistry />
-                <BrochureSection />
+                {/* <BrochureSection /> */}
                 <Faq />
                 <Enquire />
             </main>

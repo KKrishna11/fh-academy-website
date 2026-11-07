@@ -31,7 +31,7 @@ export function Footer({ home = false }: { home?: boolean }) {
                             <FLink id="founder" home={home}>The Founder</FLink>
                             <FLink id="courses" home={home}>Courses</FLink>
                             <FLink id="experience" home={home}>Experience</FLink>
-                            <Link to="/brochure">Brochure</Link>
+                            {/* <Link to="/brochure">Brochure</Link> */}
                             <FLink id="faq" home={home}>FAQ</FLink>
                         </nav>
                         <nav className="footer-col" aria-label="Courses">

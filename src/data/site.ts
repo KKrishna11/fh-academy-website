@@ -10,6 +10,6 @@ export const NAV_LINKS: NavLink[] = [
     { href: '#founder', label: 'Founder' },
     { href: '#courses', label: 'Courses' },
     { href: '#experience', label: 'Experience' },
-    { href: '#brochure', label: 'Brochure' },
+    // { href: '#brochure', label: 'Brochure' },
     { href: '#faq', label: 'FAQ' },
 ];
