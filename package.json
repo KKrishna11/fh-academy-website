@@ -15,6 +15,7 @@
     "build:host": "npm install --legacy-peer-deps && npm --prefix server install --legacy-peer-deps && npm run build"
   },
   "dependencies": {
+    "mysql2": "^3.24.6",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^7.18.5"
