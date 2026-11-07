@@ -11,7 +11,8 @@
     "dev:all": "concurrently -k -n web,api \"npm run dev\" \"npm run server\"",
     "test:server": "npm --prefix server test",
     "install:all": "npm install && npm --prefix server install",
-    "build:demo": "node scripts/build-demo-data.mjs && VITE_DEMO_PREVIEW=true vite build --outDir dist-demo"
+    "build:demo": "node scripts/build-demo-data.mjs && VITE_DEMO_PREVIEW=true vite build --outDir dist-demo",
+    "build:host": "npm run install:all && npm run build"
   },
   "dependencies": {
     "react": "^18.3.1",
