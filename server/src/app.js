@@ -26,7 +26,7 @@ function normalisePhone(raw) {
   return /^[6-9]\d{9}$/.test(d) ? '+91' + d : null;
 }
 const UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid'];
-const CONSENT_TEXT = 'I agree to the Privacy Policy and to be contacted by Florian Hurel Hair Academy about my enquiry and future courses.';
+const CONSENT_TEXT = 'I agree to the Privacy Policy and to be contacted by Florian Hurel Academy about my enquiry and future courses.';
 
 function readPerson(b) {
   const p = {
@@ -449,8 +449,21 @@ function createApp(deps) {
 
   // Serve the built React site from the same server when a static dir is given.
   if (cfg.staticDir && fs.existsSync(cfg.staticDir)) {
-    app.use(express.static(cfg.staticDir, { index: false, maxAge: '1h' }));
-    app.use((req, res, next) => (req.method === 'GET' ? res.sendFile(path.join(cfg.staticDir, 'index.html')) : next()));
+    const seoPages = require('./seo-pages');
+    const indexHtml = fs.readFileSync(path.join(cfg.staticDir, 'index.html'), 'utf8');
+    // Static files only; a missing file falls through instead of receiving the app HTML.
+    app.use(express.static(cfg.staticDir, { index: false, maxAge: '1h', fallthrough: true }));
+    app.use((req, res, next) => {
+      if (req.method !== 'GET' && req.method !== 'HEAD') return next();
+      // A path that names a file (for example /assets/index.js or /og-image.jpg) but does
+      // not exist is a real 404 - it must never receive the app's HTML shell (a soft-404
+      // confuses crawlers and hides broken asset links).
+      if (path.extname(req.path)) return res.status(404).type('text/plain').send('Not found: ' + req.path);
+      // A known public page gets its own title, description, canonical, og tags and real
+      // text in the raw HTML (seo-pages.js). Anything else is a real 404.
+      const page = seoPages.forPath(req.path);
+      res.status(page ? 200 : 404).type('html').send(seoPages.render(indexHtml, page, cfg.publicUrl));
+    });
   }
   return app;
 }

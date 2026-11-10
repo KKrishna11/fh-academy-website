@@ -26,7 +26,7 @@ function createMailer(env) {
     host: env.SMTP_HOST, port: Number(env.SMTP_PORT || 587), secure: String(env.SMTP_PORT) === '465',
     auth: { user: env.SMTP_USER, pass: env.SMTP_PASS },
   }) : null;
-  const brand = 'Florian Hurel Hair Academy';
+  const brand = 'Florian Hurel Academy';
   // Contact details come only from SUPPORT_* in server/.env. When empty, the Need Help box simply tells the
   // student to reply to this email; no placeholder text is ever shown to a customer.
   const supportEmail = (env.SUPPORT_EMAIL || '').trim();
@@ -55,7 +55,7 @@ function createMailer(env) {
 <div style="max-width:620px;margin:0 auto;background:#ffffff">
   <div style="background:#14100d;padding:28px 32px;text-align:center">
     <div style="font-size:22px;letter-spacing:4px;color:#f5efe6">FLORIAN HUREL</div>
-    <div style="font-size:12px;letter-spacing:6px;color:#c9a25e;margin-top:4px">HAIR ACADEMY</div>
+    <div style="font-size:12px;letter-spacing:6px;color:#c9a25e;margin-top:4px">ACADEMY</div>
     <div style="font-size:10px;letter-spacing:3px;color:#8c8378;margin-top:6px">LEARN &bull; CREATE &bull; INSPIRE</div>
   </div>
   <div style="padding:32px">
