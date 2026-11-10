@@ -59,5 +59,21 @@ const e = process.env;
   if (app.reconcileAwaiting) setInterval(() => app.reconcileAwaiting().catch((x) => console.error('reconcile', x.message)), 2 * 60 * 1000).unref();
   // Resend confirmations (email / WhatsApp) that failed the first time, up to 5 tries over a few hours.
   if (app.retryConfirmations) setInterval(() => app.retryConfirmations().catch((x) => console.error('confirm retry', x.message)), 5 * 60 * 1000).unref();
-  app.listen(Number(e.PORT || 3000), () => console.log('academy server up, CCAvenue mode:', cfg.mode, 'test course:', cfg.enableTestCourse));
+  // Canonical host for public pages. Check Host directly rather than trusting
+  // arbitrary forwarded-host headers. Keep APIs and non-read requests unchanged
+  // so payment callbacks, webhooks and form submissions are not redirected.
+  require('http').createServer((req, res) => {
+    const host = String(req.headers.host || '').toLowerCase();
+    const url = req.url || '/';
+    const pathname = url.split('?')[0];
+    const isApi = pathname === '/api' || pathname.startsWith('/api/');
+    if ((req.method === 'GET' || req.method === 'HEAD') &&
+        /^www\.florianhurelacademy\.com(?::\d+)?$/.test(host) &&
+        url.startsWith('/') && !isApi) {
+      res.writeHead(301, { Location: 'https://florianhurelacademy.com' + url });
+      res.end();
+      return;
+    }
+    app(req, res);
+  }).listen(Number(e.PORT || 3000), () => console.log('academy server up, CCAvenue mode:', cfg.mode, 'test course:', cfg.enableTestCourse));
 })().catch((x) => { console.error('startup failed:', x.message); process.exit(1); });
