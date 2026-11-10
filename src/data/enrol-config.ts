@@ -11,7 +11,7 @@ export const SIGNATURE_COURSE = 4;
 export const isTestCourse = (n: number) => n >= 90;
 
 /** Items the Academy has confirmed are included with every course. */
-export const INCLUDED = ['Florian Hurel Hair Academy certificate'];
+export const INCLUDED = ['Florian Hurel Academy certificate'];
 
 /**
  * GST is ADDED ON TOP of the listed course price (confirmed by the Academy). The server works out the fee, the GST

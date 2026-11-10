@@ -9,7 +9,7 @@ import { Founder } from '../sections/Founder';
 import { Courses } from '../sections/Courses';
 import { Experience } from '../sections/Experience';
 import { Artistry } from '../sections/Artistry';
-import { BrochureSection } from '../sections/BrochureSection';
+// import { BrochureSection } from '../sections/BrochureSection'; // hidden at the Academy's request (2026-11-08); file kept
 import { Faq, FAQ_ITEMS } from '../sections/Faq';
 import { Enquire } from '../sections/Enquire';
 import { COURSES } from '../data/courses';
@@ -22,16 +22,16 @@ import { jumpToId, scrollToTopNow } from '../lib/scroll';
 const LANDING_LD: object[] = [
     {
         '@context': 'https://schema.org', '@type': 'EducationalOrganization',
-        name: 'Florian Hurel Hair Academy',
+        name: 'Florian Hurel Academy',
         description: 'The education arm of Florian Hurel Hair Couture & Spa. Seven hands-on hair courses for 2027.',
         parentOrganization: { '@type': 'Organization', name: 'Florian Hurel Hair Couture & Spa', url: BRAND_SITE },
         sameAs: [INSTAGRAM_URL, BRAND_SITE],
     },
     {
-        '@context': 'https://schema.org', '@type': 'ItemList', name: 'Florian Hurel Hair Academy 2027 courses',
+        '@context': 'https://schema.org', '@type': 'ItemList', name: 'Florian Hurel Academy 2027 courses',
         itemListElement: COURSES.map((c, i) => ({
             '@type': 'ListItem', position: i + 1,
-            item: { '@type': 'Course', name: c.name, description: c.about, provider: { '@type': 'EducationalOrganization', name: 'Florian Hurel Hair Academy', sameAs: [BRAND_SITE] } },
+            item: { '@type': 'Course', name: c.name, description: c.about, provider: { '@type': 'EducationalOrganization', name: 'Florian Hurel Academy', sameAs: [BRAND_SITE] } },
         })),
     },
     {
@@ -42,7 +42,7 @@ const LANDING_LD: object[] = [
 
 export function Landing() {
     useSeo({
-        title: 'Florian Hurel Hair Academy 2027 | Seven hands-on hair courses',
+        title: 'Florian Hurel Academy 2027 | Seven hands-on hair courses',
         description: 'Seven hands-on courses in cutting, colour, texture, editorial work and barbering, taught by the creative team of Florian Hurel Hair Couture & Spa.',
         path: '/', jsonLd: LANDING_LD,
     });
@@ -64,7 +64,7 @@ export function Landing() {
                 <Courses />
                 <Experience />
                 <Artistry />
-                {/* <BrochureSection /> */}
+                {/* <BrochureSection /> hidden at the Academy's request (2026-11-08); section file kept */}
                 <Faq />
                 <Enquire />
             </main>

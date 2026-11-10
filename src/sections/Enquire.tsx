@@ -123,7 +123,7 @@ export function Enquire() {
                             <div className="field field-wide consent">
                                 <label htmlFor="eq-consent">
                                     <input id="eq-consent" type="checkbox" checked={vals.consent} onChange={(e) => { setVals((v) => ({ ...v, consent: e.target.checked })); setErrs((x) => ({ ...x, consent: '' })); }} />
-                                    <span>I agree to the <Link to="/privacy">Privacy Policy</Link> and to be contacted by Florian Hurel Hair Academy about my enquiry and future courses.</span>
+                                    <span>I agree to the <Link to="/privacy">Privacy Policy</Link> and to be contacted by Florian Hurel Academy about my enquiry and future courses.</span>
                                 </label>
                                 {errs.consent && <span className="field-err" role="alert">{errs.consent}</span>}
                             </div>

@@ -8,7 +8,7 @@ import { FlipBook } from '../components/FlipBook';
 import { Link } from '../lib/router';
 
 export function BrochurePage() {
-    useSeo({ title: 'The 2027 brochure | Florian Hurel Hair Academy', description: 'Read the Florian Hurel Hair Academy 2027 course reference page by page: all seven courses, durations and prices.', path: '/brochure' });
+    useSeo({ title: 'The 2027 brochure | Florian Hurel Academy', description: 'Read the Florian Hurel Academy 2027 course reference page by page: all seven courses, durations and prices.', path: '/brochure' });
     useReveal();
     useLayoutEffect(() => { scrollToTopNow(); }, []);
     return (

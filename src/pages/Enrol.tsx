@@ -74,7 +74,7 @@ const cleanPhone = (raw: string) => {
 };
 
 export function EnrolPage() {
-    useSeo({ title: 'Enrol | Florian Hurel Hair Academy', description: 'Choose your batch and enrol in a Florian Hurel Hair Academy course.', path: '/enrol' });
+    useSeo({ title: 'Enrol | Florian Hurel Academy', description: 'Choose your batch and enrol in a Florian Hurel Academy course.', path: '/enrol' });
     useLayoutEffect(() => { scrollToTopNow(); }, []);
     const mobile = useIsMobile();
     const navigate = useNavigate();
@@ -226,7 +226,7 @@ export function EnrolPage() {
                     <div className="e3-head">
                         <div>
                             <h1 className="e3-title">{step === 2 ? <>Review &amp; <em>pay</em></> : mobile && sub === 'details' ? <>Your <em>details</em></> : <>Reserve your <em>seat</em></>}</h1>
-                            <p className="e3-sub">{step === 2 ? 'Check your booking and you are in.' : mobile && sub === 'details' ? 'We will send your confirmation here.' : <>Florian Hurel Hair Academy · 3-day courses · {timing} · one payment books all 3 days</>}</p>
+                            <p className="e3-sub">{step === 2 ? 'Check your booking and you are in.' : mobile && sub === 'details' ? 'We will send your confirmation here.' : <>Florian Hurel Academy · 3-day courses · {timing} · one payment books all 3 days</>}</p>
                         </div>
                         <Stepper step={step} />
                     </div>
@@ -294,7 +294,7 @@ export function EnrolPage() {
                                             <h2 id="e3-r2" className="e3-h"><span className="e3-no">2</span> Payment</h2>
                                             <p className="e3-note">You will complete payment on CCAvenue&apos;s secure page, where you choose UPI, card or net banking. We never see or store your card or bank details.</p>
                                             <div className={'e3-consent' + (errs.consent ? ' has-err' : '')}>
-                                                <label><input id="e3-consent" type="checkbox" checked={consent} onChange={(e) => { setConsent(e.target.checked); setErrs({ ...errs, consent: '' }); }} aria-invalid={!!errs.consent} /> <span>I agree to the <button type="button" className="linkish" onClick={() => setLegal('terms')}>Terms</button>, the <button type="button" className="linkish" onClick={() => setLegal('refund')}>Refund Policy</button> and the <button type="button" className="linkish" onClick={() => setLegal('privacy')}>Privacy Policy</button>, and to be contacted by Florian Hurel Hair Academy about my enrolment and future courses.</span></label>
+                                                <label><input id="e3-consent" type="checkbox" checked={consent} onChange={(e) => { setConsent(e.target.checked); setErrs({ ...errs, consent: '' }); }} aria-invalid={!!errs.consent} /> <span>I agree to the <button type="button" className="linkish" onClick={() => setLegal('terms')}>Terms</button>, the <button type="button" className="linkish" onClick={() => setLegal('refund')}>Refund Policy</button> and the <button type="button" className="linkish" onClick={() => setLegal('privacy')}>Privacy Policy</button>, and to be contacted by Florian Hurel Academy about my enrolment and future courses.</span></label>
                                                 {errs.consent && <span className="e3-err" role="alert">{errs.consent}</span>}
                                             </div>
                                             {msg && <div className="enquire-fail" role="alert">{msg}</div>}
@@ -343,7 +343,7 @@ export function EnrolPage() {
 }
 
 export function PaymentResultPage() {
-    useSeo({ title: 'Payment status | Florian Hurel Hair Academy', description: 'Status of your Academy enrolment payment.', path: '/payment/result' });
+    useSeo({ title: 'Payment status | Florian Hurel Academy', description: 'Status of your Academy enrolment payment.', path: '/payment/result' });
     useLayoutEffect(() => { scrollToTopNow(); }, []);
     const navigate = useNavigate();
     const order = new URLSearchParams(location.search).get('order') || '';

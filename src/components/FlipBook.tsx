@@ -189,7 +189,7 @@ export function FlipBook({ hotkeys = false }: { compact?: boolean; hotkeys?: boo
                                     {Math.abs(i - turned) <= 1 ? <SpreadFace s={s} /> : null}
                                 </div>
                             </div>
-                            <div className="face back" aria-hidden="true"><span className="back-mark">Florian Hurel Hair Academy</span></div>
+                            <div className="face back" aria-hidden="true"><span className="back-mark">Florian Hurel Academy</span></div>
                         </div>
                     ))}
                 </div>

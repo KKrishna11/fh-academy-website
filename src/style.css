@@ -1,5 +1,5 @@
 /* ============================================================
-   FLORIAN HUREL HAIR ACADEMY 2027 — design system
+   FLORIAN HUREL ACADEMY 2027 — design system
    Verified brand tokens (from florianhurelhaircouture.com):
    champagne #EFD9B3 · deep warm brown #4C3724 · rich brown
    #A36F48 · ink #212529 · ivory #F7F4F1 · gold #C9A96E
@@ -718,7 +718,7 @@ section[id] { scroll-margin-top: 76px; }
 .e3-tick { flex: none; color: #2f7d4f; }
 .e3-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 28px; align-items: start; }
 .e3-left { display: grid; gap: 22px; min-width: 0; }
-.e3-panel { background: #fffdf8; border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+.e3-panel { background: #fffdf8; border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
 .e3-h { font-family: var(--serif); font-weight: 400; font-size: 1.35rem; margin: 0; display: flex; align-items: center; gap: 12px; color: var(--ink); }
 .e3-no { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--brown); color: var(--ivory); font: 600 .78rem var(--sans); }
 .e3-note { margin: 6px 0 14px; font-size: .82rem; color: var(--muted); line-height: 1.5; }

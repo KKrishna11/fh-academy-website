@@ -14,7 +14,7 @@ export function Hero() {
                 <div className="hero-grid">
                     <div className="hero-year" aria-hidden="true">27</div>
                     <div className="hero-copy">
-                        <p className="eyebrow a-fade">The Hair Academy</p>
+                        <p className="eyebrow a-fade">The Academy</p>
                         <h1 className="hero-title">
                             <span className="line"><span>Where technique</span></span>
                             <span className="line"><span>becomes <em>artistry.</em></span></span>

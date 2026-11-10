@@ -69,14 +69,14 @@ export function PrivacyBody({ openLegal }: BodyProps) {
             <h2>Security</h2>
             <p>We use encrypted connections, restrict access to our records and keep payment secrets on the server only. No online system is perfectly secure, so we cannot promise absolute security.</p>
             <h2>Contact</h2>
-            <p>{L.legalEntity}<br />{L.address}<br />Email: <a href={`mailto:${L.email}`}>{L.email}</a><br />Phone: {L.phone}<br />Complaints: {L.grievanceName}</p>
+            <p>{L.legalEntity}<br />{L.address}<br />Email: <a href={`mailto:${L.email}`}>{L.email}</a><br />Phone: {L.phone}<br />Complaints: <a href={`mailto:${L.grievanceName}`}>{L.grievanceName}</a></p>
         </>
     );
 }
 
 export function PrivacyPage() {
     return (
-        <Shell title="Privacy Policy" path="/privacy" desc="How Florian Hurel Hair Academy collects, uses and protects your personal information.">
+        <Shell title="Privacy Policy" path="/privacy" desc="How Florian Hurel Academy collects, uses and protects your personal information.">
             <PrivacyBody />
         </Shell>
     );
@@ -121,7 +121,7 @@ export function TermsBody({ openLegal }: BodyProps) {
 
 export function TermsPage() {
     return (
-        <Shell title="Terms & Conditions" path="/terms" desc="Terms for enrolling in Florian Hurel Hair Academy courses.">
+        <Shell title="Terms & Conditions" path="/terms" desc="Terms for enrolling in Florian Hurel Academy courses.">
             <TermsBody />
         </Shell>
     );
@@ -136,8 +136,6 @@ export function RefundBody({ openLegal }: BodyProps) {
             <p>{L.transferRule}</p>
             <h2>If the Academy cancels or reschedules</h2>
             <p>{L.academyCancelRule}</p>
-            <h2>How refunds are paid</h2>
-            <p>Approved refunds go back to the original payment method through CCAvenue. They are processed within {L.refundDays}, and your bank may take additional time to show the credit.</p>
             <h2>Payment failed or charged twice</h2>
             <p>If your payment failed but money left your account, it is normally returned automatically by your bank or the payment gateway. If you were charged but have no confirmation, or were charged twice, email <a href={`mailto:${L.email}`}>{L.email}</a> with your order number and we will check and correct it.</p>
             <h2>Contact</h2>
@@ -148,7 +146,7 @@ export function RefundBody({ openLegal }: BodyProps) {
 
 export function RefundPage() {
     return (
-        <Shell title="Cancellation & Refund Policy" path="/refund" desc="How cancellations, batch changes and refunds work at Florian Hurel Hair Academy.">
+        <Shell title="Cancellation & Refund Policy" path="/refund" desc="How cancellations, batch changes and refunds work at Florian Hurel Academy.">
             <RefundBody />
         </Shell>
     );

@@ -31,7 +31,7 @@ export function Footer({ home = false }: { home?: boolean }) {
                             <FLink id="founder" home={home}>The Founder</FLink>
                             <FLink id="courses" home={home}>Courses</FLink>
                             <FLink id="experience" home={home}>Experience</FLink>
-                            {/* <Link to="/brochure">Brochure</Link> */}
+                            {/* Brochure link hidden at the Academy's request (2026-11-08); page kept at /brochure but unlinked */}
                             <FLink id="faq" home={home}>FAQ</FLink>
                         </nav>
                         <nav className="footer-col" aria-label="Courses">
@@ -45,18 +45,18 @@ export function Footer({ home = false }: { home?: boolean }) {
                             </p>
                             <p><Link to="/enrol">Enrol in a batch</Link></p>
                             <p>
-                                <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" style={{ display: 'inline', padding: 0 }}>Instagram</a>
+                                <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" style={{ display: 'inline', padding: 0 }}>@florianhurelhaircoutureandspa</a>
                             </p>
-                            {/* <p>
+                            <p>
                                 <a href={BRAND_SITE} target="_blank" rel="noopener noreferrer" style={{ display: 'inline', padding: 0 }}>florianhurelhaircouture.com</a>
-                            </p> */}
+                            </p>
                         </div>
                     </div>
                 </div>
             </div>
             <div className="footer-bar">
                 <div className="wrap">
-                    <span>© 2027 Florian Hurel Hair Academy</span>
+                    <span>© 2027 Florian Hurel Academy</span>
                     <span className="footer-legal"><Link to="/privacy">Privacy Policy</Link> · <Link to="/terms">Terms &amp; Conditions</Link> · <Link to="/refund">Refund Policy</Link></span>
                 </div>
             </div>
