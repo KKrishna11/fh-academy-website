@@ -20,6 +20,12 @@ function fmtTiming(t) {
   return t && t.start && t.end ? `${to12(t.start)} - ${to12(t.end)} each day` : '';
 }
 
+/** "a@x.com, b@y.com" (commas, semicolons or spaces) -> "a@x.com, b@y.com". Bad entries are dropped, repeats removed. */
+function addressList(v) {
+  const seen = new Set();
+  return String(v || '').split(/[,;\s]+/).map((x) => x.trim()).filter((x) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(x) && !seen.has(x.toLowerCase()) && seen.add(x.toLowerCase())).join(', ');
+}
+
 function createMailer(env) {
   const configured = Boolean(nodemailer && env.SMTP_HOST && env.SMTP_USER && env.SMTP_PASS);
   const tx = configured ? nodemailer.createTransport({
@@ -92,14 +98,14 @@ function createMailer(env) {
     enabled: () => configured,
     /** Owner alert (refund needed, confirmation could not be delivered). Goes to ALERT_EMAIL, else SUPPORT_EMAIL. */
     async sendAlert(subject, text) {
-      const to = (env.ALERT_EMAIL || env.SUPPORT_EMAIL || '').trim();
+      const to = addressList(env.ALERT_EMAIL) || addressList(env.SUPPORT_EMAIL);
       if (!configured || !to) return { ok: false, error: 'no_alert_address' };
       await sendMail(to, `[Academy] ${subject}`, text);
       return { ok: true };
     },
     /** New website enquiry to the academy inbox: ENQUIRY_EMAIL, else ALERT_EMAIL, else SUPPORT_EMAIL. Reply goes to the enquirer. */
     async sendEnquiry(q) {
-      const to = (env.ENQUIRY_EMAIL || env.ALERT_EMAIL || env.SUPPORT_EMAIL || '').trim();
+      const to = addressList(env.ENQUIRY_EMAIL) || addressList(env.ALERT_EMAIL) || addressList(env.SUPPORT_EMAIL);
       if (!configured || !to) return { ok: false, error: 'no_enquiry_address' };
       const lines = [['Name', q.name], ['Email', q.email], ['Phone / WhatsApp', q.phone], ['City', q.city || '-'], ['Course', q.course], ['Experience', q.experience || '-'], ['Message', q.message || '-']];
       const text = lines.map(([k, v]) => `${k}: ${v}`).join('\n');
