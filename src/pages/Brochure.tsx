@@ -29,8 +29,7 @@ export function BrochurePage() {
                         <FlipBook hotkeys />
                     </div>
                     <div className="brochure-actions">
-                        <a className="btn btn-solid" href="/FH-Academy-2027-Brochure.pdf" download="FH-Academy-2027-Brochure.pdf">Download brochure (PDF)</a>
-                        {" "}<Link className="btn btn-ghost" to="/">Back to the site</Link>
+                        <Link className="btn btn-ghost" to="/">Back to the site</Link>
                     </div>
                 </div>
             </main>

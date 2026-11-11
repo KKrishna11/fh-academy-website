@@ -16,7 +16,6 @@ export function BrochureSection() {
                         </p>
                         <div className="rv">
                             <Link className="btn btn-solid" to="/brochure">Open the full brochure</Link>
-                            {" "}<a className="btn btn-ghost" href="/FH-Academy-2027-Brochure.pdf" download="FH-Academy-2027-Brochure.pdf">Download brochure (PDF)</a>
                         </div>
                     </div>
                     <div className="brochure-stage rv">
