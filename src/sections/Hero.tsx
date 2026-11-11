@@ -1,6 +1,5 @@
 import React from 'react';
 import { hero } from '../assets/images';
-import { Course } from '../data/courses';
 import { scrollToId } from '../lib/scroll';
 
 export function Hero() {
@@ -20,8 +19,8 @@ export function Hero() {
                             <span className="line"><span>becomes <em>artistry.</em></span></span>
                         </h1>
                         <p className="hero-sub a-fade">
-                            Seven hands-on courses in cutting, colour, texture, editorial work and barbering,
-                            taught in small groups by the creative team of Florian Hurel Hair Couture &amp; Spa.
+                            Hands-on courses taught in small groups by the creative team of
+                            Florian Hurel Hair Couture &amp; Spa. The 2027 courses will be announced soon.
                         </p>
                         <div className="hero-actions a-fade-2">
                             <a className="btn btn-solid" href="#courses" onClick={scrollToId('courses')}>Explore the courses</a>

@@ -1,10 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { COURSES } from '../data/courses';
 import { CONTACT_URL, INSTAGRAM_URL } from '../data/site';
 import { ENQUIRY_EMAIL } from '../config/env';
 import { EMPTY_ENQUIRY, EnquiryValues, LIMITS, enquiryText, submitEnquiry, validateEnquiry } from '../lib/enquiry';
-import { takePrefillCourse } from '../lib/nav';
-import { Link } from '../lib/router';
+import { takePrefillCourse } from '../lib/nav';import { Link } from '../lib/router';
 import { filterCity, filterName, filterPhone } from '../lib/validate';
 
 type Status = 'idle' | 'sending' | 'sent' | 'failed' | 'rate' | 'inactive' | 'preview';
@@ -95,9 +93,7 @@ export function Enquire() {
                                 <label htmlFor="eq-course">Course</label>
                                 <select id="eq-course" value={vals.course} onChange={set('course')} aria-invalid={!!errs.course} aria-describedby={errs.course ? 'eq-course-err' : undefined}>
                                     <option value="" disabled>Choose a course</option>
-                                    {COURSES.map((c) => (
-                                        <option key={c.number} value={c.name}>{`${String(c.number).padStart(2, '0')} · ${c.name} · ${c.price}`}</option>
-                                    ))}
+                                    <option value="Courses to be announced">Courses to be announced</option>
                                     <option value="Not sure yet">Not sure yet</option>
                                 </select>
                                 {errs.course && <span id="eq-course-err" className="field-err" role="alert">{errs.course}</span>}

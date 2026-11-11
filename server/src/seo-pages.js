@@ -27,28 +27,20 @@ const STYLE = `<style>
 
 const wrap = (inner) => `${STYLE}<div id="seo-pre"><div class="seo-in">${inner}</div></div>`;
 
-const COURSES = [
-  { name: 'Salon Intensive Cut & Colour', duration: '3 days', price: '₹30,000', about: 'A focused programme for working hairdressers who want to sharpen cutting and colouring in one stretch. Precise, repeatable cutting methods and a solid grasp of colour, practised on models every day.' },
-  { name: 'Express Colour', duration: '3 days', price: '₹25,000', about: 'A short, fast course on colour that works in a busy salon. Quick highlighting and balayage methods that give natural depth and a soft blend without long appointments.' },
-  { name: 'Texture / Updos', duration: '3 days', price: '₹20,000', about: 'Work confidently with wavy and curly hair, and finish it as an updo. Learn how texture changes cutting, balance and shape, and how to section, pin and finish an updo that respects natural movement.' },
-  { name: 'Photographic / Editorial with Florian Hurel', duration: '2 days', price: '₹2,50,000', about: 'Learn how hair is created for the camera. See how a look is planned and styled for a shoot, how to work with a team on set, and how salon skills adapt to images. You finish with a photograph of your own work.' },
-  { name: 'Collection by FH Team', duration: '3 days', price: '₹75,000', about: "A first look at the Academy's newest work. The creative team presents the season's cut and colour ideas on models, explains the thinking behind them, and guides you through trying the techniques." },
-  { name: 'Barbering', duration: '3 days', price: '₹25,000', about: "Modern barbering that gives short hair, fades and finishing the same care as long hair. Blend with clippers and scissors, shape for each client's head and hair type, and finish with a clean, confident style." },
-  { name: 'Self Grooming Class', duration: '3 days', price: '₹10,000', about: 'A practical class on personal grooming and presentation. Learn what suits your face shape, hair, skin and style, and how to keep a clean, polished look every day, with hands-on guidance from the Academy team.' },
-];
+// Courses were disapproved by the business on 11 November 2026: no course names,
+// prices or curriculum appear anywhere until the 2027 collection is announced.
+const COURSES_NOTE = 'The 2027 courses are being finalised by the Academy and will be announced soon. Send an enquiry and the Academy team will tell you first.';
 
 const FAQ = [
   ['How long are the courses?', 'Every course runs three days, hands-on, with daily model work.'],
   ['When are the 2027 dates?', 'Dates for the 2027 collection are confirmed by the Academy at enrolment.'],
-  ['Do I need experience?', 'It depends on the course. Salon Intensive Cut & Colour is for qualified or experienced hairdressers. Barbering is open to all experience levels. The Self Grooming Class is open to everyone and needs no experience. Entry requirements are listed with each course.'],
-  ['How much do the courses cost?', 'Prices run from ₹10,000 for the Self Grooming Class to ₹2,50,000 for Photographic / Editorial with Florian Hurel. Each course price is listed in the courses section.'],
-  ['Which course is right for me?', 'Read the seven course descriptions in the courses section, then send an enquiry. The Academy team replies with dates and recommends the right course for your experience and goals.'],
+  ['Do I need experience?', 'It depends on the course. Entry requirements for each course are confirmed by the Academy at enrolment.'],
+  ['How much do the courses cost?', 'Course fees for 2027 are to be announced. Send an enquiry and the Academy team will share them with you.'],
+  ['Which course is right for me?', 'Send an enquiry. The Academy team replies with dates and recommends the right course for your experience and goals.'],
   ['How do I enquire?', 'Use the enquiry form below. It is sent to the Florian Hurel Hair Couture & Spa team, who reply with dates and next steps.'],
 ];
 
-const courseList = COURSES.map(
-  (c) => `<li><strong>${c.name}</strong> - ${c.duration} - ${c.price}. ${c.about}</li>`
-).join('\n');
+const courseList = `<li>${COURSES_NOTE}</li>`;
 
 const faqList = FAQ.map(([q, a]) => `<h2>${q}</h2><p>${a}</p>`).join('\n');
 
@@ -71,13 +63,13 @@ const L = {
 
 const PAGES = {
   '/': {
-    title: 'Florian Hurel Academy 2027 | Seven hands-on hair courses',
-    description: 'Seven hands-on courses in cutting, colour, texture, editorial work and barbering, taught by the creative team of Florian Hurel Hair Couture & Spa.',
+    title: 'Florian Hurel Academy 2027 | Courses to be announced',
+    description: 'Hands-on hair courses for 2027, taught in small groups by the creative team of Florian Hurel Hair Couture & Spa. Courses to be announced.',
     html: wrap(`
 <h1>Where technique becomes artistry.</h1>
-<p>Seven hands-on courses in cutting, colour, texture, editorial work and barbering, taught in small groups by the creative team of Florian Hurel Hair Couture &amp; Spa.</p>
+<p>Hands-on courses taught in small groups by the creative team of Florian Hurel Hair Couture &amp; Spa. The 2027 courses will be announced soon.</p>
 <h2>An education in precision, artistry and couture discipline</h2>
-<p>The Florian Hurel Academy distils years of session, salon and editorial work into seven compact courses for 2027. Small groups, models every day, and direct time with the creative team behind the collections.</p>
+<p>The Florian Hurel Academy distils years of session, salon and editorial work into compact courses for 2027. Small groups, models every day, and direct time with the creative team behind the collections.</p>
 <ul>
 <li><strong>Hands-on</strong> Demonstrations each morning, guided practice on models every day.</li>
 <li><strong>Small groups</strong> Direct time with the educators, with room for questions throughout.</li>
@@ -124,14 +116,10 @@ ${courseList}
 
   '/brochure': {
     title: 'The 2027 brochure | Florian Hurel Academy',
-    description: 'Read the Florian Hurel Academy 2027 course reference page by page: all seven courses, durations and prices.',
+    description: 'The Florian Hurel Academy 2027 brochure. Courses to be announced.',
     html: wrap(`
-<h1>The 2027 brochure - ten pages, cover to cover</h1>
-<p>Read the Florian Hurel Academy 2027 course reference page by page: all seven courses, durations and prices.</p>
-<p><a href="/FH-Academy-2027-Brochure.pdf">Download brochure (PDF)</a></p>
-<ul>
-${courseList}
-</ul>
+<h1>The 2027 brochure</h1>
+<p>${COURSES_NOTE}</p>
 <p class="seo-fine">© 2027 Florian Hurel Academy</p>`),
   },
 

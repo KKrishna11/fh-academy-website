@@ -11,7 +11,7 @@ export function About() {
                         <h2 className="h-display rv">An education in <em>precision,</em> artistry and couture discipline</h2>
                         <p className="lede first rv">
                             The Florian Hurel Academy distils years of session, salon and editorial
-                            work into seven compact courses for 2027. Small groups, models every day,
+                            work into compact courses for 2027. Small groups, models every day,
                             and direct time with the creative team behind the collections.
                         </p>
                         <ul className="about-points rv">

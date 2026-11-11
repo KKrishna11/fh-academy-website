@@ -1,18 +1,17 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { hero, glance, artistryDuo, logoDark } from '../assets/images';
-import { COURSES, Course } from '../data/courses';
 
+// Courses were disapproved by the business on 2026-11-11: the flipbook shows
+// no course names, durations or prices until the 2027 collection is announced.
 type SpreadDef =
     | { kind: 'cover' }
     | { kind: 'glance' }
-    | { kind: 'course'; course: Course }
     | { kind: 'close' };
 
 function buildSpreads(): SpreadDef[] {
     return [
         { kind: 'cover' },
         { kind: 'glance' },
-        ...COURSES.map((course) => ({ kind: 'course' as const, course })),
         { kind: 'close' },
     ];
 }
@@ -22,8 +21,7 @@ const SPREADS = buildSpreads();
 function spreadLabel(s: SpreadDef) {
     if (s.kind === 'cover') return 'Cover';
     if (s.kind === 'glance') return 'At a glance';
-    if (s.kind === 'close') return 'Enrol';
-    return `Course ${String(s.course.number).padStart(2, '0')}`;
+    return 'Enrol';
 }
 
 function SpreadFace({ s }: { s: SpreadDef }) {
@@ -34,7 +32,7 @@ function SpreadFace({ s }: { s: SpreadDef }) {
                     <img className="sp-logo" src={logoDark} alt="Florian Hurel Hair Couture & Spa Academy" />
                     <p className="sp-eyebrow">Course reference</p>
                     <h3 className="sp-title">Academy <em>2027</em></h3>
-                    <p className="sp-small">7 courses planned for 2027</p>
+                    <p className="sp-small">Courses to be announced</p>
                 </div>
                 <div className="sp-image"><img src={hero} alt="Editorial portrait from the Academy collection" style={{ objectPosition: '50% 20%' }} /></div>
             </div>
@@ -46,14 +44,7 @@ function SpreadFace({ s }: { s: SpreadDef }) {
                 <div className="sp-text">
                     <p className="sp-eyebrow">Find your course</p>
                     <h3 className="sp-title">Courses at a glance</h3>
-                    <table className="sp-table">
-                        <thead><tr><th>Course</th><th>Duration</th><th>Price</th></tr></thead>
-                        <tbody>
-                            {COURSES.map((c) => (
-                                <tr key={c.number}><td>{c.name}</td><td>{c.duration}</td><td>{c.price}</td></tr>
-                            ))}
-                        </tbody>
-                    </table>
+                    <p className="sp-body">The 2027 courses are being finalised by the Academy and will be announced soon.</p>
                 </div>
                 <div className="sp-image"><img src={glance} alt="Editorial portrait from the Academy collection" style={{ objectPosition: '50% 25%' }} /></div>
             </div>
@@ -72,23 +63,7 @@ function SpreadFace({ s }: { s: SpreadDef }) {
             </div>
         );
     }
-    const c = s.course;
-    return (
-        <div className="sp sp-course">
-            <div className="sp-text">
-                <p className="sp-eyebrow">Course {String(c.number).padStart(2, '0')} of 07</p>
-                <h3 className="sp-title">{c.name}</h3>
-                <p className="sp-body">{c.about}</p>
-                <ul className="sp-list">{c.taught.map((t) => <li key={t}>{t}</li>)}</ul>
-                <div className="sp-facts">
-                    <span><b>Duration</b>{c.duration}</span>
-                    <span><b>Price</b>{c.price}</span>
-                    <span><b>Dates 2027</b>Confirmed at enrolment</span>
-                </div>
-            </div>
-            <div className="sp-image"><img src={c.photo} alt={c.alt} style={{ objectPosition: c.pos }} /></div>
-        </div>
-    );
+    return null;
 }
 
 export function FlipBook({ hotkeys = false }: { compact?: boolean; hotkeys?: boolean }) {

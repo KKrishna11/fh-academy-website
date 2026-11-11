@@ -2,7 +2,7 @@ import React from 'react';
 
 export function StatsBar() {
     const stats = [
-        { value: '07', label: 'Courses for 2027' },
+        { value: '2027', label: 'Courses to be announced' },
         { value: '3', label: 'Days, every course' },
         { value: 'Daily', label: 'Hands-on model work' },
         { value: 'FH', label: 'Led by Florian & team' },

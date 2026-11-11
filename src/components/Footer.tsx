@@ -2,7 +2,6 @@ import React from 'react';
 import { Link } from '../lib/router';
 import { logoLight } from '../assets/images';
 import { BRAND_SITE, INSTAGRAM_URL } from '../data/site';
-import { COURSES } from '../data/courses';
 import { scrollToId } from '../lib/scroll';
 import { setPendingScroll } from '../lib/nav';
 
@@ -21,8 +20,8 @@ export function Footer({ home = false }: { home?: boolean }) {
                             <img src={logoLight} alt="Florian Hurel Hair Couture & Spa Academy" />
                             <p>
                                 The education arm of Florian Hurel Hair Couture &amp; Spa.
-                                Seven hands-on courses for 2027, taught in small groups,
-                                with daily model work.
+                                Hands-on courses for 2027, taught in small groups,
+                                with daily model work. Courses to be announced.
                             </p>
                         </div>
                         <nav className="footer-col" aria-label="Explore">
@@ -36,7 +35,7 @@ export function Footer({ home = false }: { home?: boolean }) {
                         </nav>
                         <nav className="footer-col" aria-label="Courses">
                             <p className="footer-head">Courses</p>
-                            {COURSES.map((c) => <FLink key={c.number} id="courses" home={home}>{c.name}</FLink>)}
+                            <FLink id="courses" home={home}>Courses to be announced</FLink>
                         </nav>
                         <div className="footer-col wide">
                             <p className="footer-head">Contact</p>

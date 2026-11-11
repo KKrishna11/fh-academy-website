@@ -12,7 +12,6 @@ import { Artistry } from '../sections/Artistry';
 // import { BrochureSection } from '../sections/BrochureSection'; // hidden at the Academy's request (2026-11-08); file kept
 import { Faq, FAQ_ITEMS } from '../sections/Faq';
 import { Enquire } from '../sections/Enquire';
-import { COURSES } from '../data/courses';
 import { BRAND_SITE, INSTAGRAM_URL } from '../data/site';
 import { takePendingScroll } from '../lib/nav';
 import { useReveal } from '../lib/useReveal';
@@ -23,16 +22,9 @@ const LANDING_LD: object[] = [
     {
         '@context': 'https://schema.org', '@type': 'EducationalOrganization',
         name: 'Florian Hurel Academy',
-        description: 'The education arm of Florian Hurel Hair Couture & Spa. Seven hands-on hair courses for 2027.',
+        description: 'The education arm of Florian Hurel Hair Couture & Spa. Hands-on hair courses for 2027, to be announced.',
         parentOrganization: { '@type': 'Organization', name: 'Florian Hurel Hair Couture & Spa', url: BRAND_SITE },
         sameAs: [INSTAGRAM_URL, BRAND_SITE],
-    },
-    {
-        '@context': 'https://schema.org', '@type': 'ItemList', name: 'Florian Hurel Academy 2027 courses',
-        itemListElement: COURSES.map((c, i) => ({
-            '@type': 'ListItem', position: i + 1,
-            item: { '@type': 'Course', name: c.name, description: c.about, provider: { '@type': 'EducationalOrganization', name: 'Florian Hurel Academy', sameAs: [BRAND_SITE] } },
-        })),
     },
     {
         '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -42,8 +34,8 @@ const LANDING_LD: object[] = [
 
 export function Landing() {
     useSeo({
-        title: 'Florian Hurel Academy 2027 | Seven hands-on hair courses',
-        description: 'Seven hands-on courses in cutting, colour, texture, editorial work and barbering, taught by the creative team of Florian Hurel Hair Couture & Spa.',
+        title: 'Florian Hurel Academy 2027 | Courses to be announced',
+        description: 'Hands-on hair courses for 2027, taught in small groups by the creative team of Florian Hurel Hair Couture & Spa. Courses to be announced.',
         path: '/', jsonLd: LANDING_LD,
     });
     useReveal();
