@@ -88,7 +88,7 @@ export function TermsBody({ openLegal }: BodyProps) {
             <p>These terms apply when you enrol in a course from {L.brand} ({L.legalEntity}, part of {L.parent}). By paying for a course you accept them.</p>
             <h2>Courses and batches</h2>
             <ul>
-                <li>Each course runs as a batch of 3 consecutive days, from 10:00 AM to 5:00 PM each day. One payment books all 3 days of the batch.</li>
+                <li>Each course runs as a batch. One payment books the whole batch. Batch dates and timings are announced by the Academy.</li>
                 <li>Course names, fees and dates are those shown on the enrolment page when you pay. Seats are limited and are confirmed only after payment succeeds.</li>
                 <li>Fees are in Indian rupees. {L.gstNote}</li>
             </ul>

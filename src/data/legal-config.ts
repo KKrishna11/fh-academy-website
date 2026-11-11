@@ -1,5 +1,6 @@
 // Facts shown on the legal pages (Privacy, Terms & Conditions, Cancellation & Refund).
 // All items below were confirmed by the business on 10 November 2026.
+// The pages must be complete before CCAvenue goes live (they review them).
 export const LEGAL = {
     brand: 'Florian Hurel Academy',
     parent: 'Florian Hurel Hair Couture & Spa',
@@ -13,5 +14,5 @@ export const LEGAL = {
     academyCancelRule: 'If the Academy cancels or reschedules a batch, we will inform you and reschedule the course to new dates. Your enrolment is carried over to the rescheduled dates.',
     grievanceName: 'academy@florianhurelhaircouture.com',
     jurisdiction: 'Mumbai',
-    updated: '10 November 2026',
+    updated: '11 November 2026',
 };

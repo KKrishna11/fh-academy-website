@@ -226,7 +226,7 @@ export function EnrolPage() {
                     <div className="e3-head">
                         <div>
                             <h1 className="e3-title">{step === 2 ? <>Review &amp; <em>pay</em></> : mobile && sub === 'details' ? <>Your <em>details</em></> : <>Reserve your <em>seat</em></>}</h1>
-                            <p className="e3-sub">{step === 2 ? 'Check your booking and you are in.' : mobile && sub === 'details' ? 'We will send your confirmation here.' : <>Florian Hurel Academy · 3-day courses · {timing} · one payment books all 3 days</>}</p>
+                            <p className="e3-sub">{step === 2 ? 'Check your booking and you are in.' : mobile && sub === 'details' ? 'We will send your confirmation here.' : <>Florian Hurel Academy · {timing} · one payment books the whole batch</>}</p>
                         </div>
                         <Stepper step={step} />
                     </div>
@@ -239,7 +239,7 @@ export function EnrolPage() {
                                 {showPick && (
                                     <section className="e3-panel" aria-labelledby="e3-h1">
                                         <h2 id="e3-h1" className="e3-h e3-h-desk"><span className="e3-no">1</span> Choose your course</h2>
-                                        <p className="e3-note e3-note-desk">Select one batch. Prices are per seat for all 3 days. 18% GST is added at checkout.</p>
+                                        <p className="e3-note e3-note-desk">Select one batch. Prices are per seat for the whole batch. 18% GST is added at checkout.</p>
                                         <div className="e3-chips" role="group" aria-label="Filter courses">
                                             {chips.map((c) => <button key={c} type="button" className={'e3-chip' + (filter === c ? ' is-on' : '')} aria-pressed={filter === c} onClick={() => setFilter(c)}>{c}</button>)}
                                         </div>
