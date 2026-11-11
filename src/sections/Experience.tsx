@@ -25,7 +25,7 @@ export function Experience() {
                 <div className="section-head">
                     <div className="sh-copy">
                         <p className="eyebrow rv">04 · The Experience</p>
-                        <h2 className="h-display rv">Three days. Models daily. <em>Mastery by doing.</em></h2>
+                        <h2 className="h-display rv">Models daily. <em>Mastery by doing.</em></h2>
                     </div>
                     <div className="sh-note">
                         <p className="fine rv" style={{ color: 'rgba(240,231,214,.6)' }}>

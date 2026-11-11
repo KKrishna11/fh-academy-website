@@ -32,7 +32,7 @@ const wrap = (inner) => `${STYLE}<div id="seo-pre"><div class="seo-in">${inner}<
 const COURSES_NOTE = 'The 2027 courses are being finalised by the Academy and will be announced soon. Send an enquiry and the Academy team will tell you first.';
 
 const FAQ = [
-  ['How long are the courses?', 'Every course runs three days, hands-on, with daily model work.'],
+  ['How long are the courses?', 'Course lengths for 2027 will be announced with the courses.'],
   ['When are the 2027 dates?', 'Dates for the 2027 collection are confirmed by the Academy at enrolment.'],
   ['Do I need experience?', 'It depends on the course. Entry requirements for each course are confirmed by the Academy at enrolment.'],
   ['How much do the courses cost?', 'Course fees for 2027 are to be announced. Send an enquiry and the Academy team will share them with you.'],
@@ -82,7 +82,7 @@ const PAGES = {
 <ul>
 ${courseList}
 </ul>
-<h2>Three days. Models daily.</h2>
+<h2>Models daily.</h2>
 <p>The same format runs across the collection: watch it done, do it yourself, refine it with the team.</p>
 <h2>Questions, answered</h2>
 ${faqList}

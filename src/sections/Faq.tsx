@@ -1,7 +1,7 @@
 import React from 'react';
 
 export const FAQ_ITEMS: { q: string; a: string }[] = [
-    { q: 'How long are the courses?', a: 'Every course runs three days, hands-on, with daily model work.' },
+    { q: 'How long are the courses?', a: 'Course lengths for 2027 will be announced with the courses.' },
     { q: 'When are the 2027 dates?', a: 'Dates for the 2027 collection are confirmed by the Academy at enrolment.' },
     { q: 'Do I need experience?', a: 'It depends on the course. Entry requirements for each course are confirmed by the Academy at enrolment.' },
     { q: 'How much do the courses cost?', a: 'Course fees for 2027 are to be announced. Send an enquiry and the Academy team will share them with you.' },
