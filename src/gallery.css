@@ -1,0 +1,37 @@
+/* Gallery: home strip + /gallery page. Own file so style.css is untouched. Colours use the site's existing variables. */
+.gal-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px 40px; margin-bottom: clamp(24px, 4vw, 44px); }
+.gal-head .h-display { margin: 0; }
+.gal-strip { display: grid; gap: clamp(10px, 1.4vw, 18px); grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, clamp(150px, 19vw, 270px)); }
+.gal-strip .gal-tile:first-child { grid-column: 1 / span 2; grid-row: 1 / span 2; }
+.gal-tile { position: relative; display: block; margin: 0; padding: 0; border: 0; overflow: hidden; background: #1a1612; cursor: zoom-in; }
+.gal-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .9s cubic-bezier(.2, .7, .2, 1); }
+.gal-tile:hover img, .gal-tile:focus-visible img { transform: scale(1.04); }
+.gal-tile:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.gal-more { margin-top: clamp(22px, 3vw, 34px); text-align: center; }
+@media (max-width: 760px) {
+    .gal-strip { grid-template-columns: repeat(2, 1fr); grid-template-rows: none; grid-auto-rows: auto; }
+    .gal-strip .gal-tile { aspect-ratio: 4 / 3; }
+    .gal-strip .gal-tile:first-child { grid-column: 1 / span 2; grid-row: auto; aspect-ratio: 3 / 2; }
+    .gal-strip .gal-tile:nth-child(n + 4) { display: none; }
+}
+/* gallery page */
+.gal-page { padding-top: clamp(110px, 14vw, 160px); }
+.gal-grid { display: grid; gap: clamp(10px, 1.4vw, 18px); grid-template-columns: repeat(3, 1fr); }
+.gal-grid .gal-tile { aspect-ratio: 3 / 2; }
+/* a lone last photo fills the row, so the grid never ends with a gap */
+.gal-grid .gal-tile:last-child:nth-child(3n + 1) { grid-column: 1 / -1; aspect-ratio: 21 / 9; }
+@media (max-width: 900px) {
+    .gal-grid { grid-template-columns: repeat(2, 1fr); }
+    .gal-grid .gal-tile:last-child:nth-child(3n + 1) { grid-column: auto; aspect-ratio: 3 / 2; }
+    .gal-grid .gal-tile:last-child:nth-child(odd) { grid-column: 1 / -1; aspect-ratio: 21 / 9; }
+}
+/* lightbox */
+.lb { position: fixed; inset: 0; z-index: 300; background: rgba(11, 9, 7, .94); display: flex; align-items: center; justify-content: center; padding: 56px 16px 64px; }
+.lb img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+.lb button { position: absolute; background: none; border: 1px solid rgba(239, 230, 214, .35); color: #efe6d6; width: 46px; height: 46px; border-radius: 50%; font-size: 22px; line-height: 1; cursor: pointer; display: grid; place-items: center; }
+.lb button:hover, .lb button:focus-visible { border-color: var(--gold); color: var(--gold); outline: none; }
+.lb .lb-x { top: 12px; right: 12px; }
+.lb .lb-p { left: 12px; top: 50%; transform: translateY(-50%); }
+.lb .lb-n { right: 12px; top: 50%; transform: translateY(-50%); }
+.lb .lb-c { position: absolute; bottom: 20px; left: 0; right: 0; text-align: center; color: rgba(239, 230, 214, .7); font-size: 11.5px; letter-spacing: .16em; }
+@media (max-width: 560px) { .lb .lb-p, .lb .lb-n { top: auto; bottom: 10px; transform: none; } .lb .lb-c { bottom: 24px; } }

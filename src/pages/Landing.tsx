@@ -9,6 +9,7 @@ import { Founder } from '../sections/Founder';
 import { Courses } from '../sections/Courses';
 import { Experience } from '../sections/Experience';
 import { Artistry } from '../sections/Artistry';
+import { GalleryStrip } from '../sections/GalleryStrip';
 // import { BrochureSection } from '../sections/BrochureSection'; // hidden at the Academy's request (2026-11-08); file kept
 import { Faq, FAQ_ITEMS } from '../sections/Faq';
 import { Enquire } from '../sections/Enquire';
@@ -56,6 +57,7 @@ export function Landing() {
                 <Courses />
                 <Experience />
                 <Artistry />
+                <GalleryStrip />
                 {/* <BrochureSection /> hidden at the Academy's request (2026-11-08); section file kept */}
                 <Faq />
                 <Enquire />

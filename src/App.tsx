@@ -6,6 +6,7 @@ import { Landing } from './pages/Landing';
 import { BrochurePage } from './pages/Brochure';
 import { PrivacyPage, TermsPage, RefundPage } from './pages/Legal';
 import { EnrolPage, PaymentResultPage } from './pages/Enrol';
+import { GalleryPage } from './pages/Gallery';
 
 /** Last line of defence: any render error shows this branded message instead of a blank white page. */
 class ErrorBoundary extends React.Component<{ children: React.ReactNode }, { failed: boolean }> {
@@ -32,6 +33,7 @@ export function App() {
             <ErrorBoundary>
             <Routes>
                 <Route path="/" element={<Landing />} />
+                <Route path="/gallery" element={<GalleryPage />} />
                 <Route path="/brochure" element={<BrochurePage />} />
                 <Route path="/privacy" element={<PrivacyPage />} />
                 <Route path="/terms" element={<TermsPage />} />

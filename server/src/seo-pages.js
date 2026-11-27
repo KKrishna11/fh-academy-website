@@ -114,6 +114,16 @@ ${courseList}
 <p class="seo-fine">© 2027 Florian Hurel Academy</p>`),
   },
 
+  '/gallery': {
+    title: 'Gallery | Florian Hurel Academy',
+    description: 'Photos of the Florian Hurel Academy: classroom, styling floor, reception and courtyard.',
+    html: wrap(`
+<h1>Gallery</h1>
+<p>Photos of the Florian Hurel Academy: the classroom, the styling floor, reception and the courtyard.</p>
+<p><a href="/">Back to the Academy</a></p>
+<p class="seo-fine">&copy; 2027 Florian Hurel Academy</p>`),
+  },
+
   '/brochure': {
     title: 'The 2027 brochure | Florian Hurel Academy',
     description: 'The Florian Hurel Academy 2027 brochure. Courses to be announced.',
