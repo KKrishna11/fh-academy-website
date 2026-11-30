@@ -15,12 +15,12 @@
     "build:host": "npm install --legacy-peer-deps && npm --prefix server install --legacy-peer-deps && npm run build"
   },
   "dependencies": {
-    "mysql2": "^3.24.6",
+    "mysql2": "^3.25.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^7.18.5",
     "express": "^5.3.0",
-    "express-rate-limit": "^8.7.1",
+    "express-rate-limit": "^8.7.5",
     "helmet": "^8.3.0",
     "nodemailer": "^10.3.1"
   },
